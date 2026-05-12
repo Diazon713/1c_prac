@@ -39,4 +39,5 @@
     <languageCode>ru</languageCode>
   </languages>
   <catalogs>Catalog.авры</catalogs>
+  <catalogs>Catalog.рпаенсе</catalogs>
 </mdclass:Configuration>

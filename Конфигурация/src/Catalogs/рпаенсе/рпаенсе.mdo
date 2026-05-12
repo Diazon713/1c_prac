@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d2fcbc0b-5f41-4827-aeff-d29cdb57222d">
+  <producedTypes>
+    <objectType typeId="4c51625d-00c7-457c-86c8-6afea680f1da" valueTypeId="e62a6ff3-ca49-432d-bcd4-05a1cb6732de"/>
+    <refType typeId="7938b16b-f349-46f0-8d57-88b8fb4eeea8" valueTypeId="ea4ed9d8-f50e-42d2-8003-6f7be357ba30"/>
+    <selectionType typeId="00ed72eb-d9f1-416f-a174-8f34e34cfbf5" valueTypeId="7ba581f6-a3a4-4fe4-bc3e-5eaebd744109"/>
+    <listType typeId="62cf23aa-ed9f-4ed9-9519-8a5c355883b7" valueTypeId="ad468e97-2f7d-4b93-bd6c-412d793d6639"/>
+    <managerType typeId="cff5adaf-232c-482f-b5e5-b51c77ea32bf" valueTypeId="c7a99afe-04b0-48ab-a1fc-a7aafff6b4ad"/>
+  </producedTypes>
+  <name>рпаенсе</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рпаенсе</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.рпаенсе.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.рпаенсе.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
