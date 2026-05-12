@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a1ad0983-e528-4f51-a3c3-8c8b7bcb7fdd">
+  <producedTypes>
+    <objectType typeId="b4e002d7-bd0a-4a16-977a-c14f5360e15f" valueTypeId="09e4918e-0416-49a6-8d4d-143ed79d64c2"/>
+    <refType typeId="e2ccb367-57dd-4a60-b3d5-c635e7c87627" valueTypeId="222d4c8e-4075-42b3-a6ae-eae2b194e89d"/>
+    <selectionType typeId="ca46832b-04a1-46e3-a206-ca9ea7cb8bd6" valueTypeId="115c9c5c-f6f2-4284-98d6-1a0dd82b8399"/>
+    <listType typeId="7434051b-c76b-49da-bc98-81e655feb271" valueTypeId="92322d15-797f-4f57-83e5-0120e6a18abc"/>
+    <managerType typeId="4e67a305-4b37-491d-a6e9-cc1d1b7826ac" valueTypeId="24f63bad-3b64-416a-a5e0-83d6980e149f"/>
+  </producedTypes>
+  <name>авры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Авры</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.авры.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.авры.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
